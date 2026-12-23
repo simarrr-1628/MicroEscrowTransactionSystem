@@ -78,21 +78,6 @@ It improves data organization, consistency, information retrieval, and project r
 - **Easy Data Modification:** Records and table structures can be updated using SQL commands.
 - **Referential Integrity:** Foreign key constraints maintain relationships between database entities.
 
-## 🗄️ Database Structure
-
-The database consists of **8 interconnected tables**.
-
-| Table | Description |
-|---|---|
-| `users` | Stores common user information and roles. |
-| `client` | Stores client-specific details. |
-| `freelancer` | Stores freelancer profiles, skills, experience, costing, portfolio, and ratings. |
-| `admin` | Stores administrator information. |
-| `contract` | Maintains project agreements, budgets, and timelines. |
-| `milestone` | Stores milestone details, amounts, and approval status. |
-| `subtask` | Maintains individual task descriptions and completion status. |
-| `transactions` | Stores payment methods, amounts, dates, and statuses. |
-
 ### Database Relationship Flow
 
 ```text
@@ -113,27 +98,6 @@ The database consists of **8 interconnected tables**.
        /    |    \
   CONTRACT USERS MILESTONE
 ```
-
-
-## 📊 Query Processing & Analysis
-
-The project includes SQL queries for:
-
-- Retrieving records from all database tables.
-- Displaying freelancer names and costing.
-- Filtering completed transactions.
-- Finding freelancers based on costing.
-- Calculating maximum and minimum freelancer costing.
-- Finding average freelancer ratings.
-- Calculating total contract budgets.
-- Counting users by role.
-- Counting contracts associated with each client.
-- Grouping freelancers based on experience and ratings.
-- Retrieving related records using different JOIN operations.
-- Finding the highest and second-highest freelancer costing using subqueries.
-- Updating freelancer ratings and costing.
-- Updating milestone and transaction statuses.
-- Modifying database table structures.
 
 ## 🛠️ Technology Stack
 
@@ -179,44 +143,3 @@ Freelancer-Task-Tracker/
 ```bash
 git clone https://github.com/your-username/your-repository-name.git
 ```
-
-## 🔮 Future Scope
-
-- User authentication and role-based access control.
-- Actual escrow fund management and secure payment integration.
-- Automated milestone-based payment release.
-- Project progress dashboards.
-- Deadline notifications and reminders.
-- Freelancer recommendation based on skills and ratings.
-- Dispute management.
-- Project reviews and feedback.
-- Financial reports and analytics.
-- Web or mobile application integration.
-
-## 📚 Learning Outcomes
-
-- Relational database design.
-- Table creation and relationship management.
-- Primary and foreign key implementation.
-- Database constraints and validation.
-- SQL joins and subqueries.
-- Aggregate functions and grouping.
-- Data insertion, updating, and deletion.
-- Database schema modification.
-- Referential integrity.
-- Practical application of DBMS concepts.
-
-## 👨‍💻 Project Information
-
-| Detail | Information |
-|---|---|
-| Project Name | Freelancer Task Tracker – Micro Escrow Transaction System |
-| Database Name | `freelancer_task_tracker` |
-| Database | MySQL |
-| Language | SQL |
-| Tables | 8 |
-| Domain | DBMS |
-
----
-
-**Keywords:** Freelancer Management System, Micro Escrow Transaction System, MySQL, SQL, DBMS, Relational Database, Database Design, Client Management, Freelancer Profiles, Contract Management, Milestone Tracking, Subtask Management, Transaction Management, Data Integrity, Foreign Keys, SQL Joins, Subqueries, Aggregate Functions, Database Administration.
