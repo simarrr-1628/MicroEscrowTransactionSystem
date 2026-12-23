@@ -1,5 +1,3 @@
-# MicroEscrowTransactionSystem
-
 # Micro Escrow Transaction System  |  Freelancer Task Tracker
 
 **A MySQL-based database management system for managing freelance users, projects, contracts, milestones, subtasks, and transaction records.**
